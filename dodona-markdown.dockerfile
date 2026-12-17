@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 # The judge builds its feedback with jq
 RUN apk add --no-cache jq \
