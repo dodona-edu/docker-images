@@ -1,4 +1,4 @@
-FROM python:3.15.2-slim-trixie
+FROM python:3.15.3-slim-trixie
 
 COPY dodona-assembly/requirements.txt /requirements.txt
 COPY dodona-assembly/build.txt /build.txt
