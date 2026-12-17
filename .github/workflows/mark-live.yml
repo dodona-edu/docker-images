@@ -198,7 +198,6 @@ jobs:
           "bash": {"judge-bash": ["integration_test.yml", "requirements.yml"]},
           "compilers": {"judge-compilers": ["test.yml", "requirements.yml"]},
           "csharp": {"judge-csharp": ["integration_test.yml"]},
-          "haskell": {"judge-haskell": ["integration_test.yml", "packages.yml"]},
           "html": {"judge-html": ["integration_test.yml", "requirements.yml"]},
           "java": {"judge-java": ["integration_test.yml"]},
           "markdown": {"judge-markdown": ["integration_test.yml"]},
