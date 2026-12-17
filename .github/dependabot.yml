@@ -28,9 +28,6 @@ updates:
     versions:
     - ">= 10.3.a"
     - "< 10.4"
-  - dependency-name: haskell
-    versions:
-    - ">= 9.13"
 # One entry per image, so each image's bumps arrive as one PR, verified against that image's candidate build.
 - package-ecosystem: pip
   directory: "/dodona-assembly"

@@ -50,12 +50,6 @@ jobs:
     with:
       image: ${{ fromJSON(inputs.refs).prolog }}
 
-  judge-haskell:
-    if: ${{ fromJSON(inputs.refs).haskell }}
-    uses: dodona-edu/judge-haskell/.github/workflows/e2e.yml@master
-    with:
-      image: ${{ fromJSON(inputs.refs).haskell }}
-
   judge-scheme:
     if: ${{ fromJSON(inputs.refs).scheme }}
     runs-on: ubuntu-latest
