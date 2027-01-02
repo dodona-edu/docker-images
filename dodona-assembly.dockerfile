@@ -3,8 +3,8 @@ FROM python:3.15.2-slim-trixie
 COPY dodona-assembly/requirements.txt /requirements.txt
 COPY dodona-assembly/build.txt /build.txt
 
-ARG QEMU_VERSION="11.1.3"
-ARG QEMU_SHA256="5a8289c7940dc77d3873c81a6c29ba3afe1446fc9d36e77fa1658cdbecb84b22"
+ARG QEMU_VERSION="11.2.0"
+ARG QEMU_SHA256="baae6eac4a6dbeffaff194e23f0fe7f72514480071bb2d0f0e9b70c3b4aaded5"
 ARG VALGRIND_VERSION="3.27.1"
 ARG VALGRIND_SHA256="5d589152eb8071c02feab8ce6ab719e431a1fbc3e2b1700f5432632a8b9264dc"
 
